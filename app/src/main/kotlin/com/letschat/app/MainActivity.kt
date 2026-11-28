@@ -29,7 +29,7 @@ class MainActivity : AppCompatActivity() {
         webView.webViewClient = WebViewClient()
         webView.webChromeClient = WebChromeClient()
 
-        webView.loadUrl("https://mdsohanmia3373-del.github.io/")
+        webView.loadUrl("https://mdsohanmia3373-del.github.io/Let-s-Chat-/")
     }
 
     @Deprecated("Deprecated in Java")
